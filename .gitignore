@@ -1,0 +1,14 @@
+# 运行数据（个人学习记录 / 语音缓存，不要上传）
+EchoEnglishData/
+
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+
+# 打包中间产物
+build/
+dist/
+
+# 如不想把 exe 放进仓库（改放 Releases），取消下一行注释
+# EchoEnglish.exe
